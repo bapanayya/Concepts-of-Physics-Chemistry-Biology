@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Concepts of Physics, Chemistry &amp; Biology — Expert Review Portal</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --border: #d8e1ee;
+      --text: #000000;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 36px 20px 60px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, #9a3412 0%, #c2410c 45%, #ea580c 82%, #f59e0b 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 30px 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+    .hero-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: rgba(255,255,255,0.2);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
+    .hero p { margin: 0; font-size: 15.5px; opacity: 0.96; max-width: 780px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .card.phy { border-top: 5px solid #ea580c; }
+    .card.chem { border-top: 5px solid #2563eb; }
+    .card.bio { border-top: 5px solid #059669; }
+    .badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+    .phy .badge { background: linear-gradient(90deg, #c2410c, #f59e0b); }
+    .chem .badge { background: linear-gradient(90deg, #1d4ed8, #0284c7); }
+    .bio .badge { background: linear-gradient(90deg, #047857, #0d9488); }
+    h2 { margin: 0 0 8px; font-size: 21px; }
+    .desc { margin: 0; font-size: 14.5px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 11px 16px;
+      border-radius: 10px;
+      color: #ffffff;
+    }
+    .phy .btn { background: #ea580c; }
+    .chem .btn { background: #2563eb; }
+    .bio .btn { background: #059669; }
+    .btn:hover { opacity: 0.92; }
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <span class="hero-tag">English Edition &bull; Expert Review Portal</span>
+      <h1>Concepts of Physics, Chemistry &amp; Biology</h1>
+      <p>Combined single-page review editions containing complete concept notes, diagrams, solved examples, rapid-revision formula sheets, practice MCQs, and on-demand interactive simulations.</p>
+    </section>
+
+    <div class="grid">
+      <article class="card phy">
+        <div>
+          <span class="badge">Physics &bull; Units 1&ndash;20</span>
+          <h2>Physics All-Units Review</h2>
+          <p class="desc">Complete 20-unit Physics syllabus notes, SVG diagrams, interactive calculators, 20 cheat sheets, practice quizzes, and 20 embedded Canvas simulation labs.</p>
+        </div>
+        <a class="btn" href="./physics-all-units-review.html">Open Physics Review &rarr;</a>
+      </article>
+
+      <article class="card chem">
+        <div>
+          <span class="badge">Chemistry &bull; Units 1&ndash;20</span>
+          <h2>Chemistry All-Units Review</h2>
+          <p class="desc">Complete 20-unit Physical, Inorganic &amp; Organic Chemistry notes, molecular &amp; mechanism diagrams, formula sheets, MCQs, and interactive labs.</p>
+        </div>
+        <a class="btn" href="./chemistry-all-units-review.html">Open Chemistry Review &rarr;</a>
+      </article>
+
+      <article class="card bio">
+        <div>
+          <span class="badge">Biology &bull; Units 1&ndash;10</span>
+          <h2>Biology All-Units Review</h2>
+          <p class="desc">Complete 10-unit NCERT/NEET Biology notes, labeled anatomical &amp; cellular diagrams, rapid revision tables, MCQs, and interactive simulations.</p>
+        </div>
+        <a class="btn" href="./biology-all-units-review.html">Open Biology Review &rarr;</a>
+      </article>
+    </div>
+
+    <footer>
+      Prepared for Expert Content Review &bull; Select any subject above to launch the full interactive review page.
+    </footer>
+  </div>
+</body>
+</html>
