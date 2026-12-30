@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B2C5F" />
+    <title>SankalpAgni — Content Creator Registration</title>
+    <meta
+      name="description"
+      content="Register as a Subject Matter Expert, Educator, Translator, Simulation or Puzzle Creator with SankalpAgni (Internal Fire for Success)."
+    />
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-wrap">
+          <img src="./logo.png" alt="SankalpAgni Logo" class="brand-logo" />
+          <div>
+            <h1 class="brand-name">
+              SankalpAgni <span class="brand-caption">— Internal Fire for Success</span>
+            </h1>
+            <p class="brand-sub">Content Creator &amp; Educator Registration Portal</p>
+          </div>
+        </div>
+        <a href="https://www.sankalpagni.com" target="_blank" rel="noopener noreferrer" class="header-link">
+          Visit sankalpagni.com &rarr;
+        </a>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <!-- Intro Banner -->
+      <section class="intro-card">
+        <div class="intro-badge">OPEN CALL FOR EDUCATORS &amp; CREATORS</div>
+        <h2>Help Shape the Future of NEET &amp; JEE Aspirants Across India</h2>
+        <p>
+          We are inviting passionate teachers, subject-matter experts, researchers, medical/engineering
+          scholars, translators, and simulation/puzzle developers to contribute original, high-impact
+          learning content in <strong>English + 12 Indian Regional Languages</strong>.
+        </p>
+        <div class="highlights-row">
+          <span class="highlight-pill">Physics &bull; Chemistry &bull; Biology &bull; Maths</span>
+          <span class="highlight-pill">Notes &bull; Q-Bank &bull; Simulations &bull; Puzzles</span>
+          <span class="highlight-pill">Flexible Remote Contribution</span>
+        </div>
+      </section>
+
+      <!-- Live Configuration Notice (auto-hidden when endpoint is configured) -->
+      <div id="demoNotice" class="notice-banner" hidden>
+        <strong>Preview Mode:</strong> Live backend endpoint is not linked yet. Submissions are saved
+        locally and can be downloaded or emailed until you paste your Google Apps Script / Formspree
+        URL in <code>app.js</code>.
+      </div>
+
+      <!-- Registration Form -->
+      <form id="creatorForm" class="form-card" novalidate>
+        <!-- Honeypot anti-spam field -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="website_url">Leave this field empty</label>
+          <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div id="formError" class="error-banner" role="alert" hidden></div>
+
+        <!-- Section 1: Personal & Contact Details -->
+        <fieldset class="form-section">
+          <legend><span class="step-num">1</span> Personal &amp; Contact Details</legend>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                required
+                placeholder="e.g., Dr. Ananya Rao"
+              />
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address <span class="req">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="name@example.com"
+              />
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="field">
+              <label for="mobile">Mobile Number (10 digits) <span class="req">*</span></label>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                required
+                maxlength="10"
+                inputmode="numeric"
+                placeholder="9876543210"
+              />
+            </div>
+
+            <div class="field">
+              <label for="whatsapp">WhatsApp Number</label>
+              <input
+                type="tel"
+                id="whatsapp"
+                name="whatsapp"
+                maxlength="10"
+                inputmode="numeric"
+                placeholder="9876543210"
+              />
+            </div>
+
+            <div class="field checkbox-align">
+              <label class="inline-check">
+                <input type="checkbox" id="sameWhatsapp" checked />
+                <span>WhatsApp same as Mobile</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="city">City / District <span class="req">*</span></label>
+              <input type="text" id="city" name="city" required placeholder="e.g., Visakhapatnam" />
+            </div>
+
+            <div class="field">
+              <label for="state">State / Union Territory <span class="req">*</span></label>
+              <select id="state" name="state" required>
+                <option value="">Select State / UT...</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Section 2: Academic & Professional Background -->
+        <fieldset class="form-section">
+          <legend><span class="step-num">2</span> Academic &amp; Professional Background</legend>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="qualification">Highest Qualification <span class="req">*</span></label>
+              <select id="qualification" name="qualification" required>
+                <option value="">Select Qualification...</option>
+                <option value="Ph.D.">Ph.D.</option>
+                <option value="MBBS / MD / BDS">MBBS / MD / BDS</option>
+                <option value="M.Sc.">M.Sc.</option>
+                <option value="M.Tech / M.E.">M.Tech / M.E.</option>
+                <option value="B.Tech / B.E.">B.Tech / B.E.</option>
+                <option value="B.Sc. / B.Ed.">B.Sc. / B.Ed.</option>
+                <option value="Pursuing MBBS / PG / Engineering">Pursuing MBBS / PG / Engineering</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="currentRole">Current Role / Profession <span class="req">*</span></label>
+              <select id="currentRole" name="currentRole" required>
+                <option value="">Select Role...</option>
+                <option value="Lecturer / Professor">Lecturer / Professor</option>
+                <option value="School / Coaching Faculty">School / Coaching Faculty</option>
+                <option value="Research Scholar">Research Scholar</option>
+                <option value="Medical / Engineering Student">Medical / Engineering Student</option>
+                <option value="Freelance Content Creator">Freelance Content Creator</option>
+                <option value="Simulation / Web Developer">Simulation / Web Developer</option>
+                <option value="Translator / Proofreader">Translator / Proofreader</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="organization">Institution / Organization (Optional)</label>
+              <input
+                type="text"
+                id="organization"
+                name="organization"
+                placeholder="College, School, Institute, or Independent"
+              />
+            </div>
+
+            <div class="field">
+              <label for="experience">Teaching / Content Experience <span class="req">*</span></label>
+              <select id="experience" name="experience" required>
+                <option value="">Select Experience...</option>
+                <option value="Fresher (< 1 year)">Fresher (&lt; 1 year)</option>
+                <option value="1 – 3 years">1 – 3 years</option>
+                <option value="3 – 5 years">3 – 5 years</option>
+                <option value="5 – 10 years">5 – 10 years</option>
+                <option value="10+ years">10+ years</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Section 3: Subject & Content Expertise -->
+        <fieldset class="form-section">
+          <legend><span class="step-num">3</span> Subject &amp; Content Generation Expertise</legend>
+
+          <div class="field">
+            <label>Subjects You Can Contribute To <span class="req">*</span></label>
+            <div class="chip-grid" id="subjectsGroup">
+              <label class="chip-option"><input type="checkbox" name="subjects" value="Physics" /><span>Physics</span></label>
+              <label class="chip-option"><input type="checkbox" name="subjects" value="Chemistry" /><span>Chemistry</span></label>
+              <label class="chip-option"><input type="checkbox" name="subjects" value="Botany" /><span>Botany</span></label>
+              <label class="chip-option"><input type="checkbox" name="subjects" value="Zoology" /><span>Zoology</span></label>
+              <label class="chip-option"><input type="checkbox" name="subjects" value="Mathematics" /><span>Mathematics</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Content Types You Can Generate <span class="req">*</span></label>
+            <div class="check-grid" id="contentTypesGroup">
+              <label class="box-option">
+                <input type="checkbox" name="contentTypes" value="Study Material (Chapter Concepts)" />
+                <span><strong>Study Material</strong><small>Structured chapter notes &amp; explanations</small></span>
+              </label>
+              <label class="box-option">
+                <input type="checkbox" name="contentTypes" value="Unit-Wise Revision Notes" />
+                <span><strong>Revision Notes</strong><small>Quick summaries, formulas &amp; mind-maps</small></span>
+              </label>
+              <label class="box-option">
+                <input type="checkbox" name="contentTypes" value="Simulations & Animations" />
+                <span><strong>Simulations / Animations</strong><small>Interactive visual concept labs</small></span>
+              </label>
+              <label class="box-option">
+                <input type="checkbox" name="contentTypes" value="Educational Puzzles & Drills" />
+                <span><strong>Puzzles &amp; Drills</strong><small>Match-the-following &amp; gamified sprints</small></span>
+              </label>
+              <label class="box-option">
+                <input type="checkbox" name="contentTypes" value="Question Bank & Solutions" />
+                <span><strong>Question Bank &amp; Q&amp;A</strong><small>MCQs, Assertion-Reason &amp; Numericals</small></span>
+              </label>
+              <label class="box-option">
+                <input type="checkbox" name="contentTypes" value="Translation / Proofreading / Review" />
+                <span><strong>Translation &amp; QA Review</strong><small>Regional translation &amp; accuracy checks</small></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Languages You Can Write / Translate In <span class="req">*</span></label>
+            <div class="chip-grid" id="languagesGroup">
+              <label class="chip-option"><input type="checkbox" name="languages" value="English" checked /><span>English</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Hindi (हिन्दी)" /><span>Hindi</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Telugu (తెలుగు)" /><span>Telugu</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Tamil (தமிழ்)" /><span>Tamil</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Kannada (ಕನ್ನಡ)" /><span>Kannada</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Malayalam (മലയാളം)" /><span>Malayalam</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Bengali (বাংলা)" /><span>Bengali</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Marathi (मराठी)" /><span>Marathi</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Gujarati (ગુજરાતી)" /><span>Gujarati</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Odia (ଓଡ଼ିଆ)" /><span>Odia</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Punjabi (ਪੰਜਾਬੀ)" /><span>Punjabi</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Assamese (অসমীয়া)" /><span>Assamese</span></label>
+              <label class="chip-option"><input type="checkbox" name="languages" value="Urdu (اردو)" /><span>Urdu</span></label>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Section 4: Availability & Portfolio -->
+        <fieldset class="form-section">
+          <legend><span class="step-num">4</span> Availability, Sample Work &amp; Declaration</legend>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="availability">Weekly Availability <span class="req">*</span></label>
+              <select id="availability" name="availability" required>
+                <option value="">Select Availability...</option>
+                <option value="5 – 10 hrs/week">5 – 10 hrs/week</option>
+                <option value="10 – 20 hrs/week">10 – 20 hrs/week</option>
+                <option value="20 – 30 hrs/week">20 – 30 hrs/week</option>
+                <option value="Full-Time">Full-Time</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="engagementType">Preferred Collaboration Model <span class="req">*</span></label>
+              <select id="engagementType" name="engagementType" required>
+                <option value="">Select Model...</option>
+                <option value="Freelance (Per Module / Per Question)">Freelance (Per Module / Per Question)</option>
+                <option value="Monthly Retainer">Monthly Retainer</option>
+                <option value="Revenue Share">Revenue Share</option>
+                <option value="Volunteer / Certificate & Recognition">Volunteer / Certificate &amp; Recognition</option>
+                <option value="Open to Discussion">Open to Discussion</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="portfolioUrl">Sample Work / Portfolio / LinkedIn / YouTube URL (Optional)</label>
+            <input
+              type="url"
+              id="portfolioUrl"
+              name="portfolioUrl"
+              placeholder="https://drive.google.com/... or https://linkedin.com/in/..."
+            />
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="bio">Brief Note on Your Strengths &amp; Topics You Love</label>
+              <span id="bioCount" class="char-count">0 / 600</span>
+            </div>
+            <textarea
+              id="bio"
+              name="bio"
+              maxlength="600"
+              rows="4"
+              placeholder="Share chapters/topics you specialize in, past content work, or any ideas you'd like to build..."
+            ></textarea>
+          </div>
+
+          <label class="inline-check declaration-check">
+            <input type="checkbox" id="declaration" name="declaration" required />
+            <span>
+              I confirm that the details provided are accurate and that any content I submit will be
+              original and free from copyright violations. <span class="req">*</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="submit-row">
+          <button type="reset" class="btn btn-outline">Reset Form</button>
+          <button type="submit" id="submitBtn" class="btn btn-primary">
+            Submit Registration
+          </button>
+        </div>
+      </form>
+
+      <!-- Confirmation Receipt Card (shown after successful submit) -->
+      <section id="successCard" class="form-card success-card" hidden>
+        <div class="success-icon" aria-hidden="true">&#10003;</div>
+        <h2>Thank You for Registering!</h2>
+        <p class="success-sub">
+          Your Content Creator registration has been recorded. Our academic team will review your
+          profile and reach out soon via WhatsApp or Email.
+        </p>
+
+        <div class="receipt-box">
+          <div class="receipt-row"><span>Reference ID</span><strong id="recRefId">—</strong></div>
+          <div class="receipt-row"><span>Name</span><strong id="recName">—</strong></div>
+          <div class="receipt-row"><span>Subjects</span><strong id="recSubjects">—</strong></div>
+          <div class="receipt-row"><span>Content Types</span><strong id="recTypes">—</strong></div>
+          <div class="receipt-row"><span>Languages</span><strong id="recLanguages">—</strong></div>
+          <div class="receipt-row"><span>Status</span><strong id="recStatus">—</strong></div>
+        </div>
+
+        <div class="success-actions">
+          <button type="button" id="copySummaryBtn" class="btn btn-primary">Copy Summary</button>
+          <button type="button" id="downloadReceiptBtn" class="btn btn-outline">Download Receipt (.txt)</button>
+          <a id="emailFallbackBtn" href="#" class="btn btn-outline">Send via Email</a>
+          <button type="button" id="newRegBtn" class="btn btn-gold">Submit Another Response</button>
+        </div>
+        <p id="copyToast" class="toast" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <strong>SankalpAgni</strong> — Internal Fire for Success &bull;
+        <a href="https://www.sankalpagni.com" target="_blank" rel="noopener noreferrer">sankalpagni.com</a>
+        /
+        <a href="https://sankalpagni.org" target="_blank" rel="noopener noreferrer">sankalpagni.org</a>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
